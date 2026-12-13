@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0079-word-search](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0093-restore-ip-addresses) |
 | [0115-distinct-subsequences](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0115-distinct-subsequences) |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0043-multiply-strings](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0066-plus-one) |
 | [0263-ugly-number](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0263-ugly-number) |
@@ -629,6 +631,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [1342-queens-that-can-attack-the-king](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/1342-queens-that-can-attack-the-king) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/2274-keep-multiplying-found-values-by-two) |
