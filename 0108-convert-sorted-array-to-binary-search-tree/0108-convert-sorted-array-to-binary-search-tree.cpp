@@ -11,18 +11,15 @@
  */
 class Solution {
 public:
-    TreeNode* sortedArrayToBST(vector<int>& nums) {
-        int n=nums.size(),l=0,r=n-1;
+    TreeNode* fn(vector<int>& nums, int l, int r) {
+        if(l>r) return NULL;
         int mi = l+(r-l)/2;
-        if(n==0) return NULL;
         TreeNode* root = new TreeNode(nums[mi]);
-        if(n==1) return root;
-        vector<int> lef(nums.begin(),nums.begin()+mi);
-        vector<int> rig(nums.begin()+mi+1,nums.end());
-        TreeNode* lt = sortedArrayToBST(lef);
-        TreeNode* rt = sortedArrayToBST(rig);
-        root->left = lt;
-        root->right = rt;
+        root->left = fn(nums,l,mi-1);
+        root->right = fn(nums,mi+1,r);
         return root;
+    }
+    TreeNode* sortedArrayToBST(vector<int>& nums) {
+        return fn(nums,0,nums.size()-1);
     }
 };
