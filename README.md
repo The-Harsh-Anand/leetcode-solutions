@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0063-unique-paths-ii](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0066-plus-one) |
 | [0079-word-search](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0079-word-search) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0119-pascals-triangle-ii](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0066-plus-one) |
 | [0263-ugly-number](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0264-ugly-number-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/The-Harsh-Anand/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
